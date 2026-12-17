@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "seq": 3,
-  "published_at": "2026-12-16T19:23:03.367Z",
+  "seq": 4,
+  "published_at": "2026-12-17T17:31:55.415Z",
   "stable": {
     "version": "0.2.1",
     "data": "2026-12-15",
@@ -15,20 +15,14 @@
     "digest": "sha256:2715009f78d158841194d57088b513f2afb2624fdee42ff8f09bfce3809568ea"
   },
   "next": {
-    "version": "0.3.0",
-    "data": "2026-12-16",
-    "resumo": "Artigos preparados para buscadores e para respostas de IA, temas centrais para guiar as pautas e um aviso de aprovação mais claro.",
+    "version": "0.3.1",
+    "data": "2026-12-17",
+    "resumo": "Correção da data dos artigos publicados antes do dia agendado.",
     "novidades": [
-      "O aviso de aprovação chega numa mensagem só, com a capa quando houver",
-      "Para pedir um ajuste, responda à mensagem escrevendo o que quer mudar, inclusive retirar um parágrafo",
-      "Novas regras de escrita para SEO e GEO, com avisos no artigo quando alguma não for cumprida",
-      "Temas centrais: o piloto automático e a direção passam a propor pautas dentro deles",
-      "Ter material próprio deixou de ser obrigatório: sem ele, o artigo é escrito com pesquisa na internet",
-      "DataForSEO é opcional e pago à parte, na conta do próprio DataForSEO; o Redaton funciona sem ele",
-      "Depois de publicar, o Redaton confere sitemap e llms.txt do blog e avisa o Bing quando o blog tem a chave",
-      "Blogs podem publicar os artigos direto na raiz do domínio"
+      "Ao aprovar e publicar agora, o artigo sai no blog com a data do dia, e não com o dia que estava reservado na agenda",
+      "Atualizar um artigo depois mantém a data com que ele foi ao ar"
     ],
     "temMudancaNoBanco": true,
-    "digest": "sha256:e04e600ff0af43a1e24b368938456f7bdc89ed6c709a9dbed4f8bd6d65b1fd5c"
+    "digest": "sha256:0349a647bd9b2e0d9bb9a2da4f4d41d9b7df3854f20c4ee8e1646ffe9b99a8ed"
   }
 }
