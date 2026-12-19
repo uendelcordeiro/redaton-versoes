@@ -1,18 +1,17 @@
 {
   "schema": 1,
-  "seq": 4,
-  "published_at": "2026-12-17T17:31:55.415Z",
+  "seq": 5,
+  "published_at": "2026-12-19T15:08:53.394Z",
   "stable": {
-    "version": "0.2.1",
-    "data": "2026-12-15",
-    "resumo": "Primeira versão com atualização pelo painel: agora você vê quando há novidade e atualiza com um clique.",
+    "version": "0.3.1",
+    "data": "2026-12-19",
+    "resumo": "Correção da data dos artigos publicados antes do dia agendado.",
     "novidades": [
-      "Nova seção Atualizações nas configurações, com o aviso de versão nova",
-      "Ponto de aviso no menu quando há atualização disponível",
-      "Correções gerais de estabilidade"
+      "Ao aprovar e publicar agora, o artigo sai no blog com a data do dia, e não com o dia que estava reservado na agenda",
+      "Atualizar um artigo depois mantém a data com que ele foi ao ar"
     ],
     "temMudancaNoBanco": true,
-    "digest": "sha256:2715009f78d158841194d57088b513f2afb2624fdee42ff8f09bfce3809568ea"
+    "digest": "sha256:0349a647bd9b2e0d9bb9a2da4f4d41d9b7df3854f20c4ee8e1646ffe9b99a8ed"
   },
   "next": {
     "version": "0.3.1",
