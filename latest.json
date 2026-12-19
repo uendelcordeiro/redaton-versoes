@@ -1,17 +1,21 @@
 {
   "schema": 1,
-  "seq": 6,
-  "published_at": "2026-12-19T18:57:01.372Z",
+  "seq": 7,
+  "published_at": "2026-12-19T18:58:44.688Z",
   "stable": {
-    "version": "0.3.1",
+    "version": "0.3.2",
     "data": "2026-12-19",
-    "resumo": "Correção da data dos artigos publicados antes do dia agendado.",
+    "resumo": "Cadastro de pessoas pelo painel, login com o olhinho da senha, reconexão do WhatsApp e modelos de IA em lista.",
     "novidades": [
-      "Ao aprovar e publicar agora, o artigo sai no blog com a data do dia, e não com o dia que estava reservado na agenda",
-      "Atualizar um artigo depois mantém a data com que ele foi ao ar"
+      "Em Aprovadores, o botão Adicionar pessoa cria o acesso (administrador ou aprovador) e mostra a senha provisória uma vez, sem usar a VPS",
+      "Também dá para cadastrar aprovadores só de WhatsApp, sem login: eles recebem os artigos e aprovam pelo número verificado",
+      "No primeiro cadastro o painel pede a chave secreta do Supabase e a guarda cifrada",
+      "No login, o olhinho mostra e esconde a senha",
+      "Em Integrações, o botão Reconectar número desconecta o número atual e gera um QR code novo na própria tela",
+      "Em Etapas do motor e em Imagem de capa, o modelo agora é escolhido numa lista de cada provedor, com a opção Outro para digitar um nome"
     ],
     "temMudancaNoBanco": true,
-    "digest": "sha256:0349a647bd9b2e0d9bb9a2da4f4d41d9b7df3854f20c4ee8e1646ffe9b99a8ed"
+    "digest": "sha256:288ebe6dde840345f7c4b0d84c81837e9570047d768069b4aaa21939a4c97644"
   },
   "next": {
     "version": "0.3.2",
