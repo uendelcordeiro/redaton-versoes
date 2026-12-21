@@ -1,19 +1,17 @@
 {
   "schema": 1,
-  "seq": 12,
-  "published_at": "2026-12-21T21:47:02.847Z",
+  "seq": 13,
+  "published_at": "2026-12-21T21:48:27.055Z",
   "stable": {
-    "version": "0.3.4",
+    "version": "0.3.5",
     "data": "2026-12-21",
-    "resumo": "Conectar o WhatsApp com um botão só.",
+    "resumo": "Artigos longos deixam de falhar na Verificação.",
     "novidades": [
-      "Em Integrações, «Conectar o WhatsApp» agora faz tudo: grava o endereço e a chave da Evolution (quando você os digita), cria a instância, mostra o QR code e configura o webhook, sem entrar no gerenciador da Evolution",
-      "Se a Evolution ainda não está ligada, a tela pede só o endereço e a chave; o nome da instância fica em Avançado (padrão: redaton)",
-      "O endereço e a chave só são gravados depois que a Evolution aceita a chave",
-      "O cartão do segredo do webhook ficou escondido em Avançado, porque a conexão já o configura sozinha"
+      "A etapa de Verificação ganhou mais espaço para responder (antes a resposta era cortada em artigos longos e a produção parava com «A IA respondeu fora do formato esperado»)",
+      "Quando uma execução para por resposta fora do formato, «Tentar de novo» reaproveita Pesquisa, Briefing e Redação já prontos e refaz só a etapa que falhou, sem custo repetido"
     ],
     "temMudancaNoBanco": false,
-    "digest": "sha256:392b6df4f28eb9ffb250314b49fb395f178efe2019bfa78b7fc791952c0fd117"
+    "digest": "sha256:7dad9fb42af7b08da0bbb9a990d7bbf1d99347fc9c09bccf4968d23271931e65"
   },
   "next": {
     "version": "0.3.5",
