@@ -1,20 +1,19 @@
 {
   "schema": 1,
-  "seq": 10,
-  "published_at": "2026-12-21T16:09:25.731Z",
+  "seq": 11,
+  "published_at": "2026-12-21T16:11:14.928Z",
   "stable": {
-    "version": "0.3.3",
+    "version": "0.3.4",
     "data": "2026-12-21",
-    "resumo": "Menos rolagem, preços de IA prontos e artigos rejeitados que podem voltar.",
+    "resumo": "Conectar o WhatsApp com um botão só.",
     "novidades": [
-      "Os modelos das listas de IA já vêm com o preço oficial do provedor: não é mais preciso cadastrar preço para usar Claude, GPT ou Gemini da lista",
-      "Em Provedores de IA, cada provedor vira uma linha que abre ao clicar, e as etapas do motor e a tabela de preços ficam recolhidas",
-      "O limite de gasto do mês passou para Provedores de IA, aba Custos, junto com o gasto do mês",
-      "Em Pautas, o que precisa de você e o que está por vir ficam em cima; publicadas, rejeitadas e retiradas vão para um Histórico recolhido",
-      "Em Artigos, o texto de um artigo rejeitado pode ser lido no painel, e o botão Reabrir para aprovação o devolve para aguardando aprovação"
+      "Em Integrações, «Conectar o WhatsApp» agora faz tudo: grava o endereço e a chave da Evolution (quando você os digita), cria a instância, mostra o QR code e configura o webhook, sem entrar no gerenciador da Evolution",
+      "Se a Evolution ainda não está ligada, a tela pede só o endereço e a chave; o nome da instância fica em Avançado (padrão: redaton)",
+      "O endereço e a chave só são gravados depois que a Evolution aceita a chave",
+      "O cartão do segredo do webhook ficou escondido em Avançado, porque a conexão já o configura sozinha"
     ],
     "temMudancaNoBanco": false,
-    "digest": "sha256:866f3b6d4dddbfa1395e27884043663e1bed16c77e7d7ba79d19d57e013b3e74"
+    "digest": "sha256:392b6df4f28eb9ffb250314b49fb395f178efe2019bfa78b7fc791952c0fd117"
   },
   "next": {
     "version": "0.3.4",
