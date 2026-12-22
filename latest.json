@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "seq": 13,
-  "published_at": "2026-12-21T21:48:27.055Z",
+  "seq": 14,
+  "published_at": "2026-12-22T21:53:21.006Z",
   "stable": {
     "version": "0.3.5",
     "data": "2026-12-21",
@@ -14,14 +14,17 @@
     "digest": "sha256:7dad9fb42af7b08da0bbb9a990d7bbf1d99347fc9c09bccf4968d23271931e65"
   },
   "next": {
-    "version": "0.3.5",
-    "data": "2026-12-21",
-    "resumo": "Artigos longos deixam de falhar na Verificação.",
+    "version": "0.3.6",
+    "data": "2026-12-22",
+    "resumo": "Vídeo do YouTube do dono dentro do artigo.",
     "novidades": [
-      "A etapa de Verificação ganhou mais espaço para responder (antes a resposta era cortada em artigos longos e a produção parava com «A IA respondeu fora do formato esperado»)",
-      "Quando uma execução para por resposta fora do formato, «Tentar de novo» reaproveita Pesquisa, Briefing e Redação já prontos e refaz só a etapa que falhou, sem custo repetido"
+      "O cérebro aceita um campo novo, `video`, no cabeçalho dos documentos do acervo (endereço do vídeo do YouTube do dono do blog), junto do título, do resumo e da transcrição",
+      "Para cada artigo, o Redaton separa os vídeos do cérebro mais próximos do assunto e a IA escolhe um só quando ele trata claramente do mesmo tema; na dúvida, o artigo sai sem vídeo",
+      "O vídeo entra no corpo como uma linha `::video[código]`, que o site troca pelo player do YouTube (só carrega ao clicar). Só vale vídeo que está no cérebro: o código nunca vem solto da IA",
+      "O gerador do site precisa estar atualizado para mostrar o player (o modelo de blog desta versão já vem pronto)",
+      "Nada muda para quem não cadastra vídeos no cérebro"
     ],
-    "temMudancaNoBanco": false,
-    "digest": "sha256:7dad9fb42af7b08da0bbb9a990d7bbf1d99347fc9c09bccf4968d23271931e65"
+    "temMudancaNoBanco": true,
+    "digest": "sha256:62bf2ac7092067db9b18d5acd918542e09e38bfb094380ae317823c8d4810ff7"
   }
 }
