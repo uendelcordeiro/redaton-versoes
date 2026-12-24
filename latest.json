@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "seq": 15,
-  "published_at": "2026-12-22T21:54:38.484Z",
+  "seq": 16,
+  "published_at": "2026-12-24T00:58:22.147Z",
   "stable": {
     "version": "0.3.6",
     "data": "2026-12-22",
@@ -17,17 +17,16 @@
     "digest": "sha256:62bf2ac7092067db9b18d5acd918542e09e38bfb094380ae317823c8d4810ff7"
   },
   "next": {
-    "version": "0.3.6",
-    "data": "2026-12-22",
-    "resumo": "Vídeo do YouTube do dono dentro do artigo.",
+    "version": "0.3.7",
+    "data": "2026-12-24",
+    "resumo": "Títulos e chamadas que despertam curiosidade, sem perder a resposta direta que o Google e as IAs pedem.",
     "novidades": [
-      "O cérebro aceita um campo novo, `video`, no cabeçalho dos documentos do acervo (endereço do vídeo do YouTube do dono do blog), junto do título, do resumo e da transcrição",
-      "Para cada artigo, o Redaton separa os vídeos do cérebro mais próximos do assunto e a IA escolhe um só quando ele trata claramente do mesmo tema; na dúvida, o artigo sai sem vídeo",
-      "O vídeo entra no corpo como uma linha `::video[código]`, que o site troca pelo player do YouTube (só carrega ao clicar). Só vale vídeo que está no cérebro: o código nunca vem solto da IA",
-      "O gerador do site precisa estar atualizado para mostrar o player (o modelo de blog desta versão já vem pronto)",
-      "Nada muda para quem não cadastra vídeos no cérebro"
+      "O Redaton passa a usar a técnica de fascínio (fascinations) no título, na descrição, em parte dos subtítulos, na chamada do vídeo e no fechamento do artigo",
+      "A curiosidade aberta é sempre respondida no próprio artigo: nada de promessa vazia nem caça-clique",
+      "A resposta direta, o resumo, as perguntas frequentes e as referências continuam claros e diretos",
+      "O tom segue a voz de cada marca, descrita no cérebro"
     ],
-    "temMudancaNoBanco": true,
-    "digest": "sha256:62bf2ac7092067db9b18d5acd918542e09e38bfb094380ae317823c8d4810ff7"
+    "temMudancaNoBanco": false,
+    "digest": "sha256:51660c77ead411fb6b68a71705361a3c81e965db92da4e31e41eac5211e7f2b2"
   }
 }
