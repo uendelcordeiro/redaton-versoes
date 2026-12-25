@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "seq": 17,
-  "published_at": "2026-12-24T08:52:06.602Z",
+  "seq": 18,
+  "published_at": "2026-12-25T20:03:52.874Z",
   "stable": {
     "version": "0.3.7",
     "data": "2026-12-24",
@@ -16,16 +16,17 @@
     "digest": "sha256:51660c77ead411fb6b68a71705361a3c81e965db92da4e31e41eac5211e7f2b2"
   },
   "next": {
-    "version": "0.3.7",
-    "data": "2026-12-24",
-    "resumo": "Títulos e chamadas que despertam curiosidade, sem perder a resposta direta que o Google e as IAs pedem.",
+    "version": "0.3.8",
+    "data": "2026-12-25",
+    "resumo": "Ajustes na técnica de fascínio para ela andar junto com as regras do Google e das IAs.",
     "novidades": [
-      "O Redaton passa a usar a técnica de fascínio (fascinations) no título, na descrição, em parte dos subtítulos, na chamada do vídeo e no fechamento do artigo",
-      "A curiosidade aberta é sempre respondida no próprio artigo: nada de promessa vazia nem caça-clique",
-      "A resposta direta, o resumo, as perguntas frequentes e as referências continuam claros e diretos",
-      "O tom segue a voz de cada marca, descrita no cérebro"
+      "Subtítulos com fascínio agora são sempre perguntas, como as buscas pedem",
+      "A palavra-chave aparece inteira no título, na descrição e nos subtítulos, e a curiosidade vem do resto da frase",
+      "A descrição começa entregando a resposta do artigo e só termina com a curiosidade",
+      "O fechamento da conclusão retoma o ganho do artigo, sem deixar pergunta sem resposta",
+      "O endereço do artigo sai curto, a partir da palavra-chave"
     ],
     "temMudancaNoBanco": false,
-    "digest": "sha256:51660c77ead411fb6b68a71705361a3c81e965db92da4e31e41eac5211e7f2b2"
+    "digest": "sha256:95de94d0e90d85a644a712f97064ad8edf25b8b6ba121d0358fbf3309426516a"
   }
 }
