@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "seq": 19,
-  "published_at": "2026-12-25T20:05:32.509Z",
+  "seq": 20,
+  "published_at": "2026-12-26T12:57:23.543Z",
   "stable": {
     "version": "0.3.8",
     "data": "2026-12-25",
@@ -17,17 +17,18 @@
     "digest": "sha256:95de94d0e90d85a644a712f97064ad8edf25b8b6ba121d0358fbf3309426516a"
   },
   "next": {
-    "version": "0.3.8",
-    "data": "2026-12-25",
-    "resumo": "Ajustes na técnica de fascínio para ela andar junto com as regras do Google e das IAs.",
+    "version": "0.3.9",
+    "data": "2026-12-26",
+    "resumo": "Ações em massa: marque várias pautas ou vários artigos e resolva tudo de uma vez.",
     "novidades": [
-      "Subtítulos com fascínio agora são sempre perguntas, como as buscas pedem",
-      "A palavra-chave aparece inteira no título, na descrição e nos subtítulos, e a curiosidade vem do resto da frase",
-      "A descrição começa entregando a resposta do artigo e só termina com a curiosidade",
-      "O fechamento da conclusão retoma o ganho do artigo, sem deixar pergunta sem resposta",
-      "O endereço do artigo sai curto, a partir da palavra-chave"
+      "Em Pautas, cada pauta ganhou uma caixinha, e dá para marcar todas de uma vez",
+      "Com as pautas marcadas, você pode reagendar todas para um mesmo dia, escolhendo o horário da primeira e o intervalo entre elas",
+      "Também dá para mandar produzir todas agora ou retirar todas da agenda, com uma confirmação antes",
+      "Em Artigos, o administrador pode marcar vários artigos e apagar os que nunca foram ao ar",
+      "Também em Artigos, dá para tirar vários artigos do site de uma vez",
+      "Quando algum item não pode receber a ação, o painel diz quantos ficaram de fora e por quê"
     ],
-    "temMudancaNoBanco": false,
-    "digest": "sha256:95de94d0e90d85a644a712f97064ad8edf25b8b6ba121d0358fbf3309426516a"
+    "temMudancaNoBanco": true,
+    "digest": "sha256:9874fa8e15e85bb45c090c1b0f52462d76202e73166c09d40454417a9f462144"
   }
 }
