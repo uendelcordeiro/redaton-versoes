@@ -1,20 +1,19 @@
 {
   "schema": 1,
-  "seq": 21,
-  "published_at": "2026-12-26T13:44:10.059Z",
+  "seq": 22,
+  "published_at": "2026-12-26T13:57:38.184Z",
   "stable": {
-    "version": "0.3.8",
-    "data": "2026-12-25",
-    "resumo": "Ajustes na técnica de fascínio para ela andar junto com as regras do Google e das IAs.",
+    "version": "0.3.11",
+    "data": "2026-12-26",
+    "resumo": "Ações em massa em Pautas e Artigos, com o apagar de artigos completo e seguro.",
     "novidades": [
-      "Subtítulos com fascínio agora são sempre perguntas, como as buscas pedem",
-      "A palavra-chave aparece inteira no título, na descrição e nos subtítulos, e a curiosidade vem do resto da frase",
-      "A descrição começa entregando a resposta do artigo e só termina com a curiosidade",
-      "O fechamento da conclusão retoma o ganho do artigo, sem deixar pergunta sem resposta",
-      "O endereço do artigo sai curto, a partir da palavra-chave"
+      "Em Pautas, marque várias pautas e reagende todas para um mesmo dia, mande produzir agora ou retire da agenda",
+      "Em Artigos, o administrador pode apagar de uma vez os artigos que nunca foram ao ar e tirar vários do site",
+      "Um artigo apagado não volta por nenhum caminho, e os links de prévia dele deixam de abrir",
+      "O endereço de um artigo apagado fica livre: um artigo novo com o mesmo endereço nasce normalmente"
     ],
-    "temMudancaNoBanco": false,
-    "digest": "sha256:95de94d0e90d85a644a712f97064ad8edf25b8b6ba121d0358fbf3309426516a"
+    "temMudancaNoBanco": true,
+    "digest": "sha256:81332afccb9031c0afcf361a3eb1f922bd732525d60a80a5ea288210f627ce6b"
   },
   "next": {
     "version": "0.3.11",
