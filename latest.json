@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "seq": 23,
-  "published_at": "2026-12-28T14:52:18.208Z",
+  "seq": 24,
+  "published_at": "2026-12-28T14:54:13.626Z",
   "stable": {
-    "version": "0.3.11",
-    "data": "2026-12-26",
-    "resumo": "Ações em massa em Pautas e Artigos, com o apagar de artigos completo e seguro.",
+    "version": "0.3.12",
+    "data": "2026-12-28",
+    "resumo": "O começo do artigo passa a prender a leitora: o resumo executivo vira uma lista de descobertas.",
     "novidades": [
-      "Em Pautas, marque várias pautas e reagende todas para um mesmo dia, mande produzir agora ou retire da agenda",
-      "Em Artigos, o administrador pode apagar de uma vez os artigos que nunca foram ao ar e tirar vários do site",
-      "Um artigo apagado não volta por nenhum caminho, e os links de prévia dele deixam de abrir",
-      "O endereço de um artigo apagado fica livre: um artigo novo com o mesmo endereço nasce normalmente"
+      "Logo abaixo da resposta direta, o resumo executivo agora traz de 3 a 5 tópicos que despertam curiosidade sobre o que a pessoa vai descobrir no artigo",
+      "Cada tópico é respondido de forma explícita dentro do próprio texto, sem promessa vazia nem caça-clique",
+      "A resposta direta continua clara e completa no topo, como o Google e as IAs pedem",
+      "O tom segue a voz de cada marca, descrita no cérebro"
     ],
-    "temMudancaNoBanco": true,
-    "digest": "sha256:81332afccb9031c0afcf361a3eb1f922bd732525d60a80a5ea288210f627ce6b"
+    "temMudancaNoBanco": false,
+    "digest": "sha256:e48ac19c53c4fb814b5a22ec1a3a8f2f30979aaed4844649ed4e289122b81754"
   },
   "next": {
     "version": "0.3.12",
