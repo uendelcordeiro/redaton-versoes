@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "seq": 25,
-  "published_at": "2026-12-29T11:32:15.766Z",
+  "seq": 26,
+  "published_at": "2027-01-01T12:00:15.894Z",
   "stable": {
     "version": "0.3.12",
     "data": "2026-12-28",
@@ -16,16 +16,18 @@
     "digest": "sha256:e48ac19c53c4fb814b5a22ec1a3a8f2f30979aaed4844649ed4e289122b81754"
   },
   "next": {
-    "version": "0.3.13",
-    "data": "2026-12-29",
-    "resumo": "A pesquisa do artigo deixa de falhar quando a IA escreve demais.",
+    "version": "0.3.14",
+    "data": "2027-01-01",
+    "resumo": "Uma imagem enviada com um pedido de mudança pelo WhatsApp deixa de ser entendida como troca de capa.",
     "novidades": [
-      "Corrigido: em alguns artigos a etapa de pesquisa parava com \"A IA respondeu fora do formato esperado\", porque a resposta da IA era cortada por ser longa demais",
-      "A pesquisa agora pede fontes e trechos mais enxutos, e a resposta tem mais espaço para chegar inteira",
-      "Se ainda assim a resposta for cortada, o sistema tenta uma vez de novo com ainda mais espaço antes de passar para o modelo reserva",
-      "A mensagem de erro na tela de Execuções agora diz com clareza quando a resposta veio cortada"
+      "Corrigido: quando o aprovador respondia ao aviso com um print do parágrafo e escrevia o pedido na legenda, o Redaton ignorava o texto e só trocava a capa",
+      "Agora, imagem com legenda que é um pedido de mudança vale como pedido de texto (a imagem não é lida; o que importa é o que está escrito na legenda)",
+      "Imagem sem legenda continua virando a capa do artigo, como antes",
+      "Legenda longa demais (acima de 1.000 caracteres) recebe \"Não entendi\" e nada é trocado",
+      "A lista de ajuda do WhatsApp explica essa regra e o limite de 1.000 caracteres",
+      "O pedido de mudança pelo WhatsApp agora pode ter até 1.000 caracteres (antes eram 500)"
     ],
-    "temMudancaNoBanco": false,
-    "digest": "sha256:0f4bad9e4c9b4ea2eadf3e7fb38f6b5dabce6c2c5ebec2acf6d8f86a598e2437"
+    "temMudancaNoBanco": true,
+    "digest": "sha256:8bbbb49b02e52b9f7b80a74c50bc09fac9436a146bf1b7a6c6788986c7ba6a4c"
   }
 }
